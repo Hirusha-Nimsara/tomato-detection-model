@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['tomato-ripe', 'tomato-unripe']
+
+roboflow:
+  workspace: test-fqgof
+  project: tomato-riped
+  version: 9
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/test-fqgof/tomato-riped/dataset/9

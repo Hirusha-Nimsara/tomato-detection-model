@@ -1,0 +1,7 @@
+path: E:\HNDDS 25.2F\Deep Learning\CW\tomato_yolo_dataset
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names: ['tomato-ripe', 'tomato-unripe']

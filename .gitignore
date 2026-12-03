@@ -1,0 +1,40 @@
+# Python-related files
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.env
+*.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs and output files
+*.log
+*.out
+*.txt
+
+# Virtual environment
+venv/
+
+# Model and weights
+*.h5
+*.keras
+*.pt
+*.onnx
+
+# Dataset and video files
+checkpoints/
+video/
+tomato_yolo_dataset/runs/
+tomato_yolo_dataset/weights/
+yolo_runs/
+
+# System files
+.DS_Store
+Thumbs.db
