@@ -3,8 +3,12 @@
 *.pyo
 *.pyd
 __pycache__/
+
+# Environment and virtual environments
+.env
+.env.*
 *.env
-*.venv
+.venv/
 env/
 venv/
 ENV/
@@ -17,27 +21,96 @@ venv.bak/
 # Logs and output files
 *.log
 *.out
-*.txt
 
-# Virtual environment
-venv/
-
-# Model and weights
+# TensorFlow and Keras models
 *.h5
+*.hdf5
 *.keras
+*.pb
+*.pbtxt
+*.tflite
+*.ckpt
+*.ckpt.*
+*.index
+*.data-*-of-*
+saved_model/
+saved_models/
+
+# PyTorch and YOLO models
 *.pt
+*.pth
+*.torchscript
+*.weights
+
+# Scikit-learn and machine learning models
+*.pkl
+*.pickle
+*.joblib
+*.sav
+
+# ONNX models
 *.onnx
+*.onnx.data
+
+# Hugging Face and Transformer models
+*.safetensors
+*.bin
+*.gguf
+*.ggml
+
+# XGBoost, LightGBM and CatBoost models
+*.model
+*.ubj
+*.bst
+*.cbm
+*.lgb
+
+# NVIDIA TensorRT models
+*.engine
+*.trt
+*.plan
+
+# Model directories
+models/
+model/
+trained_models/
+pretrained_models/
+exported_models/
+model_weights/
+weights/
+checkpoints/
+artifacts/
+
+# MLflow and training outputs
+mlruns/
+mlartifacts/
+mlflow.db
+wandb/
+runs/
+yolo_runs/
+lightning_logs/
+tensorboard_logs/
 
 # Dataset and video files
-checkpoints/
 video/
 tomato_yolo_dataset/runs/
 tomato_yolo_dataset/weights/
-yolo_runs/
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Ignore zip files
+# Compressed files
 *.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# VS Code settings
+.vscode/
+
+# Testing and cache files
+.pytest_cache/
+.mypy_cache/
+.cache/
