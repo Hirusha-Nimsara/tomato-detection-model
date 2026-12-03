@@ -1,116 +1,26 @@
-# Python-related files
-*.pyc
-*.pyo
-*.pyd
-__pycache__/
-
-# Environment and virtual environments
-.env
-.env.*
-*.env
+# Virtual environments
+venv/
 .venv/
 env/
-venv/
-ENV/
-env.bak/
-venv.bak/
 
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints/
+# Datasets
+tomato_yolo_dataset/
+tomato riped.v9i.multiclass/
 
-# Logs and output files
-*.log
-*.out
-
-# TensorFlow and Keras models
-*.h5
-*.hdf5
-*.keras
-*.pb
-*.pbtxt
-*.tflite
-*.ckpt
-*.ckpt.*
-*.index
-*.data-*-of-*
-saved_model/
-saved_models/
-
-# PyTorch and YOLO models
-*.pt
-*.pth
-*.torchscript
-*.weights
-
-# Scikit-learn and machine learning models
-*.pkl
-*.pickle
-*.joblib
-*.sav
-
-# ONNX models
-*.onnx
-*.onnx.data
-
-# Hugging Face and Transformer models
-*.safetensors
-*.bin
-*.gguf
-*.ggml
-
-# XGBoost, LightGBM and CatBoost models
-*.model
-*.ubj
-*.bst
-*.cbm
-*.lgb
-
-# NVIDIA TensorRT models
-*.engine
-*.trt
-*.plan
-
-# Model directories
-models/
-model/
-trained_models/
-pretrained_models/
-exported_models/
-model_weights/
-weights/
-checkpoints/
-artifacts/
-
-# MLflow and training outputs
-mlruns/
-mlartifacts/
-mlflow.db
-wandb/
+# Training outputs
 runs/
 yolo_runs/
-lightning_logs/
-tensorboard_logs/
+weights/
+checkpoints/
 
-# Dataset and video files
+# Videos and compressed files
 video/
-tomato_yolo_dataset/runs/
-tomato_yolo_dataset/weights/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Compressed files
+*.mp4
 *.zip
-*.rar
-*.7z
-*.tar
-*.gz
 
-# VS Code settings
-.vscode/
-
-# Testing and cache files
-.pytest_cache/
-.mypy_cache/
-.cache/
+# Trained models
+*.keras
+*.h5
+*.pt
+*.pth
+*.onnx
