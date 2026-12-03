@@ -38,3 +38,6 @@ yolo_runs/
 # System files
 .DS_Store
 Thumbs.db
+
+# Ignore zip files
+*.zip
